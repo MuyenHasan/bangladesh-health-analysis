@@ -60,6 +60,8 @@ The dataset has 720 values (5 countries × 6 indicators × 24 years), with no mi
 
 ```
 01_data_preparation.ipynb   full analysis
+queries.sql                 SQL queries (SQLite)
+requirements.txt            Python packages
 data/                       raw and cleaned CSV files
 outputs/                    summary table, dashboard (HTML and image)
 ```
