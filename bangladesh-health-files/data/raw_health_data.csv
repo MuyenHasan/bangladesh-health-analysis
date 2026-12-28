@@ -1,0 +1,721 @@
+country,country_code,year,indicator,indicator_code,value
+Bangladesh,BGD,2023,life_expectancy,SP.DYN.LE00.IN,74.672
+Bangladesh,BGD,2022,life_expectancy,SP.DYN.LE00.IN,74.265
+Bangladesh,BGD,2021,life_expectancy,SP.DYN.LE00.IN,71.103
+Bangladesh,BGD,2020,life_expectancy,SP.DYN.LE00.IN,71.421
+Bangladesh,BGD,2019,life_expectancy,SP.DYN.LE00.IN,72.625
+Bangladesh,BGD,2018,life_expectancy,SP.DYN.LE00.IN,72.122
+Bangladesh,BGD,2017,life_expectancy,SP.DYN.LE00.IN,71.606
+Bangladesh,BGD,2016,life_expectancy,SP.DYN.LE00.IN,71.075
+Bangladesh,BGD,2015,life_expectancy,SP.DYN.LE00.IN,70.543
+Bangladesh,BGD,2014,life_expectancy,SP.DYN.LE00.IN,70.016
+Bangladesh,BGD,2013,life_expectancy,SP.DYN.LE00.IN,69.487
+Bangladesh,BGD,2012,life_expectancy,SP.DYN.LE00.IN,68.989
+Bangladesh,BGD,2011,life_expectancy,SP.DYN.LE00.IN,68.499
+Bangladesh,BGD,2010,life_expectancy,SP.DYN.LE00.IN,68.009
+Bangladesh,BGD,2009,life_expectancy,SP.DYN.LE00.IN,67.527
+Bangladesh,BGD,2008,life_expectancy,SP.DYN.LE00.IN,67.047
+Bangladesh,BGD,2007,life_expectancy,SP.DYN.LE00.IN,66.458
+Bangladesh,BGD,2006,life_expectancy,SP.DYN.LE00.IN,66.048
+Bangladesh,BGD,2005,life_expectancy,SP.DYN.LE00.IN,65.509
+Bangladesh,BGD,2004,life_expectancy,SP.DYN.LE00.IN,64.912
+Bangladesh,BGD,2003,life_expectancy,SP.DYN.LE00.IN,64.288
+Bangladesh,BGD,2002,life_expectancy,SP.DYN.LE00.IN,63.591
+Bangladesh,BGD,2001,life_expectancy,SP.DYN.LE00.IN,62.836
+Bangladesh,BGD,2000,life_expectancy,SP.DYN.LE00.IN,62.049
+India,IND,2023,life_expectancy,SP.DYN.LE00.IN,72.003
+India,IND,2022,life_expectancy,SP.DYN.LE00.IN,71.698
+India,IND,2021,life_expectancy,SP.DYN.LE00.IN,67.282
+India,IND,2020,life_expectancy,SP.DYN.LE00.IN,70.156
+India,IND,2019,life_expectancy,SP.DYN.LE00.IN,70.746
+India,IND,2018,life_expectancy,SP.DYN.LE00.IN,70.415
+India,IND,2017,life_expectancy,SP.DYN.LE00.IN,70.068
+India,IND,2016,life_expectancy,SP.DYN.LE00.IN,69.709
+India,IND,2015,life_expectancy,SP.DYN.LE00.IN,69.326
+India,IND,2014,life_expectancy,SP.DYN.LE00.IN,68.932
+India,IND,2013,life_expectancy,SP.DYN.LE00.IN,68.499
+India,IND,2012,life_expectancy,SP.DYN.LE00.IN,68.076
+India,IND,2011,life_expectancy,SP.DYN.LE00.IN,67.623
+India,IND,2010,life_expectancy,SP.DYN.LE00.IN,67.162
+India,IND,2009,life_expectancy,SP.DYN.LE00.IN,66.7
+India,IND,2008,life_expectancy,SP.DYN.LE00.IN,66.247
+India,IND,2007,life_expectancy,SP.DYN.LE00.IN,65.803
+India,IND,2006,life_expectancy,SP.DYN.LE00.IN,65.373
+India,IND,2005,life_expectancy,SP.DYN.LE00.IN,64.939
+India,IND,2004,life_expectancy,SP.DYN.LE00.IN,64.484
+India,IND,2003,life_expectancy,SP.DYN.LE00.IN,64.086
+India,IND,2002,life_expectancy,SP.DYN.LE00.IN,63.649
+India,IND,2001,life_expectancy,SP.DYN.LE00.IN,63.158
+India,IND,2000,life_expectancy,SP.DYN.LE00.IN,62.749
+Sri Lanka,LKA,2023,life_expectancy,SP.DYN.LE00.IN,77.483
+Sri Lanka,LKA,2022,life_expectancy,SP.DYN.LE00.IN,77.3
+Sri Lanka,LKA,2021,life_expectancy,SP.DYN.LE00.IN,76.278
+Sri Lanka,LKA,2020,life_expectancy,SP.DYN.LE00.IN,76.928
+Sri Lanka,LKA,2019,life_expectancy,SP.DYN.LE00.IN,76.698
+Sri Lanka,LKA,2018,life_expectancy,SP.DYN.LE00.IN,76.485
+Sri Lanka,LKA,2017,life_expectancy,SP.DYN.LE00.IN,76.239
+Sri Lanka,LKA,2016,life_expectancy,SP.DYN.LE00.IN,76.136
+Sri Lanka,LKA,2015,life_expectancy,SP.DYN.LE00.IN,75.99
+Sri Lanka,LKA,2014,life_expectancy,SP.DYN.LE00.IN,75.757
+Sri Lanka,LKA,2013,life_expectancy,SP.DYN.LE00.IN,75.546
+Sri Lanka,LKA,2012,life_expectancy,SP.DYN.LE00.IN,75.187
+Sri Lanka,LKA,2011,life_expectancy,SP.DYN.LE00.IN,74.74
+Sri Lanka,LKA,2010,life_expectancy,SP.DYN.LE00.IN,74.463
+Sri Lanka,LKA,2009,life_expectancy,SP.DYN.LE00.IN,70.298
+Sri Lanka,LKA,2008,life_expectancy,SP.DYN.LE00.IN,72.556
+Sri Lanka,LKA,2007,life_expectancy,SP.DYN.LE00.IN,72.983
+Sri Lanka,LKA,2006,life_expectancy,SP.DYN.LE00.IN,72.825
+Sri Lanka,LKA,2005,life_expectancy,SP.DYN.LE00.IN,73.073
+Sri Lanka,LKA,2004,life_expectancy,SP.DYN.LE00.IN,68.022
+Sri Lanka,LKA,2003,life_expectancy,SP.DYN.LE00.IN,72.442
+Sri Lanka,LKA,2002,life_expectancy,SP.DYN.LE00.IN,72.271
+Sri Lanka,LKA,2001,life_expectancy,SP.DYN.LE00.IN,71.804
+Sri Lanka,LKA,2000,life_expectancy,SP.DYN.LE00.IN,71.179
+Nepal,NPL,2023,life_expectancy,SP.DYN.LE00.IN,70.354
+Nepal,NPL,2022,life_expectancy,SP.DYN.LE00.IN,70.087
+Nepal,NPL,2021,life_expectancy,SP.DYN.LE00.IN,68.385
+Nepal,NPL,2020,life_expectancy,SP.DYN.LE00.IN,69.106
+Nepal,NPL,2019,life_expectancy,SP.DYN.LE00.IN,69.299
+Nepal,NPL,2018,life_expectancy,SP.DYN.LE00.IN,69.036
+Nepal,NPL,2017,life_expectancy,SP.DYN.LE00.IN,68.74
+Nepal,NPL,2016,life_expectancy,SP.DYN.LE00.IN,68.444
+Nepal,NPL,2015,life_expectancy,SP.DYN.LE00.IN,67.374
+Nepal,NPL,2014,life_expectancy,SP.DYN.LE00.IN,67.812
+Nepal,NPL,2013,life_expectancy,SP.DYN.LE00.IN,67.598
+Nepal,NPL,2012,life_expectancy,SP.DYN.LE00.IN,67.364
+Nepal,NPL,2011,life_expectancy,SP.DYN.LE00.IN,67.123
+Nepal,NPL,2010,life_expectancy,SP.DYN.LE00.IN,66.772
+Nepal,NPL,2009,life_expectancy,SP.DYN.LE00.IN,66.6
+Nepal,NPL,2008,life_expectancy,SP.DYN.LE00.IN,66.442
+Nepal,NPL,2007,life_expectancy,SP.DYN.LE00.IN,66.169
+Nepal,NPL,2006,life_expectancy,SP.DYN.LE00.IN,65.891
+Nepal,NPL,2005,life_expectancy,SP.DYN.LE00.IN,65.275
+Nepal,NPL,2004,life_expectancy,SP.DYN.LE00.IN,64.744
+Nepal,NPL,2003,life_expectancy,SP.DYN.LE00.IN,64.229
+Nepal,NPL,2002,life_expectancy,SP.DYN.LE00.IN,63.507
+Nepal,NPL,2001,life_expectancy,SP.DYN.LE00.IN,63.288
+Nepal,NPL,2000,life_expectancy,SP.DYN.LE00.IN,62.642
+Pakistan,PAK,2023,life_expectancy,SP.DYN.LE00.IN,67.649
+Pakistan,PAK,2022,life_expectancy,SP.DYN.LE00.IN,67.417
+Pakistan,PAK,2021,life_expectancy,SP.DYN.LE00.IN,65.773
+Pakistan,PAK,2020,life_expectancy,SP.DYN.LE00.IN,65.701
+Pakistan,PAK,2019,life_expectancy,SP.DYN.LE00.IN,66.729
+Pakistan,PAK,2018,life_expectancy,SP.DYN.LE00.IN,66.481
+Pakistan,PAK,2017,life_expectancy,SP.DYN.LE00.IN,66.223
+Pakistan,PAK,2016,life_expectancy,SP.DYN.LE00.IN,65.943
+Pakistan,PAK,2015,life_expectancy,SP.DYN.LE00.IN,65.641
+Pakistan,PAK,2014,life_expectancy,SP.DYN.LE00.IN,65.374
+Pakistan,PAK,2013,life_expectancy,SP.DYN.LE00.IN,65.129
+Pakistan,PAK,2012,life_expectancy,SP.DYN.LE00.IN,64.883
+Pakistan,PAK,2011,life_expectancy,SP.DYN.LE00.IN,64.659
+Pakistan,PAK,2010,life_expectancy,SP.DYN.LE00.IN,64.378
+Pakistan,PAK,2009,life_expectancy,SP.DYN.LE00.IN,64.206
+Pakistan,PAK,2008,life_expectancy,SP.DYN.LE00.IN,64.002
+Pakistan,PAK,2007,life_expectancy,SP.DYN.LE00.IN,63.807
+Pakistan,PAK,2006,life_expectancy,SP.DYN.LE00.IN,63.624
+Pakistan,PAK,2005,life_expectancy,SP.DYN.LE00.IN,62.416
+Pakistan,PAK,2004,life_expectancy,SP.DYN.LE00.IN,63.097
+Pakistan,PAK,2003,life_expectancy,SP.DYN.LE00.IN,62.834
+Pakistan,PAK,2002,life_expectancy,SP.DYN.LE00.IN,62.556
+Pakistan,PAK,2001,life_expectancy,SP.DYN.LE00.IN,62.241
+Pakistan,PAK,2000,life_expectancy,SP.DYN.LE00.IN,61.903
+Bangladesh,BGD,2023,under5_mortality,SH.DYN.MORT,30.6
+Bangladesh,BGD,2022,under5_mortality,SH.DYN.MORT,30.7
+Bangladesh,BGD,2021,under5_mortality,SH.DYN.MORT,30.9
+Bangladesh,BGD,2020,under5_mortality,SH.DYN.MORT,31.4
+Bangladesh,BGD,2019,under5_mortality,SH.DYN.MORT,32.3
+Bangladesh,BGD,2018,under5_mortality,SH.DYN.MORT,33.5
+Bangladesh,BGD,2017,under5_mortality,SH.DYN.MORT,35.0
+Bangladesh,BGD,2016,under5_mortality,SH.DYN.MORT,36.7
+Bangladesh,BGD,2015,under5_mortality,SH.DYN.MORT,38.5
+Bangladesh,BGD,2014,under5_mortality,SH.DYN.MORT,40.5
+Bangladesh,BGD,2013,under5_mortality,SH.DYN.MORT,42.4
+Bangladesh,BGD,2012,under5_mortality,SH.DYN.MORT,44.4
+Bangladesh,BGD,2011,under5_mortality,SH.DYN.MORT,46.5
+Bangladesh,BGD,2010,under5_mortality,SH.DYN.MORT,48.7
+Bangladesh,BGD,2009,under5_mortality,SH.DYN.MORT,51.1
+Bangladesh,BGD,2008,under5_mortality,SH.DYN.MORT,53.6
+Bangladesh,BGD,2007,under5_mortality,SH.DYN.MORT,56.5
+Bangladesh,BGD,2006,under5_mortality,SH.DYN.MORT,59.6
+Bangladesh,BGD,2005,under5_mortality,SH.DYN.MORT,63.0
+Bangladesh,BGD,2004,under5_mortality,SH.DYN.MORT,66.8
+Bangladesh,BGD,2003,under5_mortality,SH.DYN.MORT,70.8
+Bangladesh,BGD,2002,under5_mortality,SH.DYN.MORT,75.3
+Bangladesh,BGD,2001,under5_mortality,SH.DYN.MORT,80.2
+Bangladesh,BGD,2000,under5_mortality,SH.DYN.MORT,85.5
+India,IND,2023,under5_mortality,SH.DYN.MORT,28.0
+India,IND,2022,under5_mortality,SH.DYN.MORT,29.5
+India,IND,2021,under5_mortality,SH.DYN.MORT,31.2
+India,IND,2020,under5_mortality,SH.DYN.MORT,33.0
+India,IND,2019,under5_mortality,SH.DYN.MORT,34.9
+India,IND,2018,under5_mortality,SH.DYN.MORT,36.9
+India,IND,2017,under5_mortality,SH.DYN.MORT,39.0
+India,IND,2016,under5_mortality,SH.DYN.MORT,41.3
+India,IND,2015,under5_mortality,SH.DYN.MORT,43.7
+India,IND,2014,under5_mortality,SH.DYN.MORT,46.4
+India,IND,2013,under5_mortality,SH.DYN.MORT,49.1
+India,IND,2012,under5_mortality,SH.DYN.MORT,52.0
+India,IND,2011,under5_mortality,SH.DYN.MORT,55.0
+India,IND,2010,under5_mortality,SH.DYN.MORT,58.1
+India,IND,2009,under5_mortality,SH.DYN.MORT,61.2
+India,IND,2008,under5_mortality,SH.DYN.MORT,64.5
+India,IND,2007,under5_mortality,SH.DYN.MORT,67.8
+India,IND,2006,under5_mortality,SH.DYN.MORT,71.0
+India,IND,2005,under5_mortality,SH.DYN.MORT,74.3
+India,IND,2004,under5_mortality,SH.DYN.MORT,77.7
+India,IND,2003,under5_mortality,SH.DYN.MORT,81.1
+India,IND,2002,under5_mortality,SH.DYN.MORT,84.6
+India,IND,2001,under5_mortality,SH.DYN.MORT,88.1
+India,IND,2000,under5_mortality,SH.DYN.MORT,91.8
+Sri Lanka,LKA,2023,under5_mortality,SH.DYN.MORT,6.1
+Sri Lanka,LKA,2022,under5_mortality,SH.DYN.MORT,6.3
+Sri Lanka,LKA,2021,under5_mortality,SH.DYN.MORT,6.6
+Sri Lanka,LKA,2020,under5_mortality,SH.DYN.MORT,6.9
+Sri Lanka,LKA,2019,under5_mortality,SH.DYN.MORT,7.2
+Sri Lanka,LKA,2018,under5_mortality,SH.DYN.MORT,7.6
+Sri Lanka,LKA,2017,under5_mortality,SH.DYN.MORT,7.9
+Sri Lanka,LKA,2016,under5_mortality,SH.DYN.MORT,8.3
+Sri Lanka,LKA,2015,under5_mortality,SH.DYN.MORT,8.7
+Sri Lanka,LKA,2014,under5_mortality,SH.DYN.MORT,9.2
+Sri Lanka,LKA,2013,under5_mortality,SH.DYN.MORT,9.8
+Sri Lanka,LKA,2012,under5_mortality,SH.DYN.MORT,10.3
+Sri Lanka,LKA,2011,under5_mortality,SH.DYN.MORT,10.8
+Sri Lanka,LKA,2010,under5_mortality,SH.DYN.MORT,11.2
+Sri Lanka,LKA,2009,under5_mortality,SH.DYN.MORT,21.5
+Sri Lanka,LKA,2008,under5_mortality,SH.DYN.MORT,12.0
+Sri Lanka,LKA,2007,under5_mortality,SH.DYN.MORT,12.6
+Sri Lanka,LKA,2006,under5_mortality,SH.DYN.MORT,13.3
+Sri Lanka,LKA,2005,under5_mortality,SH.DYN.MORT,14.0
+Sri Lanka,LKA,2004,under5_mortality,SH.DYN.MORT,29.0
+Sri Lanka,LKA,2003,under5_mortality,SH.DYN.MORT,15.2
+Sri Lanka,LKA,2002,under5_mortality,SH.DYN.MORT,15.5
+Sri Lanka,LKA,2001,under5_mortality,SH.DYN.MORT,15.8
+Sri Lanka,LKA,2000,under5_mortality,SH.DYN.MORT,16.3
+Nepal,NPL,2023,under5_mortality,SH.DYN.MORT,26.1
+Nepal,NPL,2022,under5_mortality,SH.DYN.MORT,27.1
+Nepal,NPL,2021,under5_mortality,SH.DYN.MORT,28.3
+Nepal,NPL,2020,under5_mortality,SH.DYN.MORT,29.6
+Nepal,NPL,2019,under5_mortality,SH.DYN.MORT,31.0
+Nepal,NPL,2018,under5_mortality,SH.DYN.MORT,32.6
+Nepal,NPL,2017,under5_mortality,SH.DYN.MORT,34.2
+Nepal,NPL,2016,under5_mortality,SH.DYN.MORT,36.0
+Nepal,NPL,2015,under5_mortality,SH.DYN.MORT,37.8
+Nepal,NPL,2014,under5_mortality,SH.DYN.MORT,39.7
+Nepal,NPL,2013,under5_mortality,SH.DYN.MORT,41.7
+Nepal,NPL,2012,under5_mortality,SH.DYN.MORT,43.7
+Nepal,NPL,2011,under5_mortality,SH.DYN.MORT,45.8
+Nepal,NPL,2010,under5_mortality,SH.DYN.MORT,47.9
+Nepal,NPL,2009,under5_mortality,SH.DYN.MORT,50.1
+Nepal,NPL,2008,under5_mortality,SH.DYN.MORT,52.4
+Nepal,NPL,2007,under5_mortality,SH.DYN.MORT,54.7
+Nepal,NPL,2006,under5_mortality,SH.DYN.MORT,57.3
+Nepal,NPL,2005,under5_mortality,SH.DYN.MORT,60.0
+Nepal,NPL,2004,under5_mortality,SH.DYN.MORT,63.1
+Nepal,NPL,2003,under5_mortality,SH.DYN.MORT,66.5
+Nepal,NPL,2002,under5_mortality,SH.DYN.MORT,70.2
+Nepal,NPL,2001,under5_mortality,SH.DYN.MORT,74.3
+Nepal,NPL,2000,under5_mortality,SH.DYN.MORT,78.7
+Pakistan,PAK,2023,under5_mortality,SH.DYN.MORT,57.8
+Pakistan,PAK,2022,under5_mortality,SH.DYN.MORT,59.7
+Pakistan,PAK,2021,under5_mortality,SH.DYN.MORT,61.7
+Pakistan,PAK,2020,under5_mortality,SH.DYN.MORT,63.7
+Pakistan,PAK,2019,under5_mortality,SH.DYN.MORT,65.8
+Pakistan,PAK,2018,under5_mortality,SH.DYN.MORT,67.9
+Pakistan,PAK,2017,under5_mortality,SH.DYN.MORT,70.1
+Pakistan,PAK,2016,under5_mortality,SH.DYN.MORT,72.4
+Pakistan,PAK,2015,under5_mortality,SH.DYN.MORT,74.8
+Pakistan,PAK,2014,under5_mortality,SH.DYN.MORT,77.2
+Pakistan,PAK,2013,under5_mortality,SH.DYN.MORT,79.6
+Pakistan,PAK,2012,under5_mortality,SH.DYN.MORT,82.0
+Pakistan,PAK,2011,under5_mortality,SH.DYN.MORT,84.3
+Pakistan,PAK,2010,under5_mortality,SH.DYN.MORT,86.5
+Pakistan,PAK,2009,under5_mortality,SH.DYN.MORT,88.5
+Pakistan,PAK,2008,under5_mortality,SH.DYN.MORT,90.5
+Pakistan,PAK,2007,under5_mortality,SH.DYN.MORT,92.3
+Pakistan,PAK,2006,under5_mortality,SH.DYN.MORT,94.2
+Pakistan,PAK,2005,under5_mortality,SH.DYN.MORT,96.0
+Pakistan,PAK,2004,under5_mortality,SH.DYN.MORT,98.0
+Pakistan,PAK,2003,under5_mortality,SH.DYN.MORT,100.1
+Pakistan,PAK,2002,under5_mortality,SH.DYN.MORT,102.5
+Pakistan,PAK,2001,under5_mortality,SH.DYN.MORT,105.1
+Pakistan,PAK,2000,under5_mortality,SH.DYN.MORT,107.9
+Bangladesh,BGD,2023,maternal_mortality,SH.STA.MMRT,115.0
+Bangladesh,BGD,2022,maternal_mortality,SH.STA.MMRT,131.0
+Bangladesh,BGD,2021,maternal_mortality,SH.STA.MMRT,194.0
+Bangladesh,BGD,2020,maternal_mortality,SH.STA.MMRT,152.0
+Bangladesh,BGD,2019,maternal_mortality,SH.STA.MMRT,157.0
+Bangladesh,BGD,2018,maternal_mortality,SH.STA.MMRT,168.0
+Bangladesh,BGD,2017,maternal_mortality,SH.STA.MMRT,179.0
+Bangladesh,BGD,2016,maternal_mortality,SH.STA.MMRT,191.0
+Bangladesh,BGD,2015,maternal_mortality,SH.STA.MMRT,204.0
+Bangladesh,BGD,2014,maternal_mortality,SH.STA.MMRT,217.0
+Bangladesh,BGD,2013,maternal_mortality,SH.STA.MMRT,230.0
+Bangladesh,BGD,2012,maternal_mortality,SH.STA.MMRT,244.0
+Bangladesh,BGD,2011,maternal_mortality,SH.STA.MMRT,258.0
+Bangladesh,BGD,2010,maternal_mortality,SH.STA.MMRT,275.0
+Bangladesh,BGD,2009,maternal_mortality,SH.STA.MMRT,293.0
+Bangladesh,BGD,2008,maternal_mortality,SH.STA.MMRT,310.0
+Bangladesh,BGD,2007,maternal_mortality,SH.STA.MMRT,334.0
+Bangladesh,BGD,2006,maternal_mortality,SH.STA.MMRT,352.0
+Bangladesh,BGD,2005,maternal_mortality,SH.STA.MMRT,378.0
+Bangladesh,BGD,2004,maternal_mortality,SH.STA.MMRT,406.0
+Bangladesh,BGD,2003,maternal_mortality,SH.STA.MMRT,436.0
+Bangladesh,BGD,2002,maternal_mortality,SH.STA.MMRT,465.0
+Bangladesh,BGD,2001,maternal_mortality,SH.STA.MMRT,495.0
+Bangladesh,BGD,2000,maternal_mortality,SH.STA.MMRT,523.0
+India,IND,2023,maternal_mortality,SH.STA.MMRT,80.0
+India,IND,2022,maternal_mortality,SH.STA.MMRT,90.0
+India,IND,2021,maternal_mortality,SH.STA.MMRT,155.0
+India,IND,2020,maternal_mortality,SH.STA.MMRT,101.0
+India,IND,2019,maternal_mortality,SH.STA.MMRT,101.0
+India,IND,2018,maternal_mortality,SH.STA.MMRT,107.0
+India,IND,2017,maternal_mortality,SH.STA.MMRT,113.0
+India,IND,2016,maternal_mortality,SH.STA.MMRT,121.0
+India,IND,2015,maternal_mortality,SH.STA.MMRT,129.0
+India,IND,2014,maternal_mortality,SH.STA.MMRT,137.0
+India,IND,2013,maternal_mortality,SH.STA.MMRT,148.0
+India,IND,2012,maternal_mortality,SH.STA.MMRT,160.0
+India,IND,2011,maternal_mortality,SH.STA.MMRT,173.0
+India,IND,2010,maternal_mortality,SH.STA.MMRT,188.0
+India,IND,2009,maternal_mortality,SH.STA.MMRT,205.0
+India,IND,2008,maternal_mortality,SH.STA.MMRT,223.0
+India,IND,2007,maternal_mortality,SH.STA.MMRT,240.0
+India,IND,2006,maternal_mortality,SH.STA.MMRT,258.0
+India,IND,2005,maternal_mortality,SH.STA.MMRT,277.0
+India,IND,2004,maternal_mortality,SH.STA.MMRT,296.0
+India,IND,2003,maternal_mortality,SH.STA.MMRT,313.0
+India,IND,2002,maternal_mortality,SH.STA.MMRT,330.0
+India,IND,2001,maternal_mortality,SH.STA.MMRT,349.0
+India,IND,2000,maternal_mortality,SH.STA.MMRT,362.0
+Sri Lanka,LKA,2023,maternal_mortality,SH.STA.MMRT,18.0
+Sri Lanka,LKA,2022,maternal_mortality,SH.STA.MMRT,22.0
+Sri Lanka,LKA,2021,maternal_mortality,SH.STA.MMRT,34.0
+Sri Lanka,LKA,2020,maternal_mortality,SH.STA.MMRT,23.0
+Sri Lanka,LKA,2019,maternal_mortality,SH.STA.MMRT,20.0
+Sri Lanka,LKA,2018,maternal_mortality,SH.STA.MMRT,21.0
+Sri Lanka,LKA,2017,maternal_mortality,SH.STA.MMRT,21.0
+Sri Lanka,LKA,2016,maternal_mortality,SH.STA.MMRT,22.0
+Sri Lanka,LKA,2015,maternal_mortality,SH.STA.MMRT,22.0
+Sri Lanka,LKA,2014,maternal_mortality,SH.STA.MMRT,23.0
+Sri Lanka,LKA,2013,maternal_mortality,SH.STA.MMRT,23.0
+Sri Lanka,LKA,2012,maternal_mortality,SH.STA.MMRT,24.0
+Sri Lanka,LKA,2011,maternal_mortality,SH.STA.MMRT,25.0
+Sri Lanka,LKA,2010,maternal_mortality,SH.STA.MMRT,26.0
+Sri Lanka,LKA,2009,maternal_mortality,SH.STA.MMRT,28.0
+Sri Lanka,LKA,2008,maternal_mortality,SH.STA.MMRT,30.0
+Sri Lanka,LKA,2007,maternal_mortality,SH.STA.MMRT,31.0
+Sri Lanka,LKA,2006,maternal_mortality,SH.STA.MMRT,32.0
+Sri Lanka,LKA,2005,maternal_mortality,SH.STA.MMRT,32.0
+Sri Lanka,LKA,2004,maternal_mortality,SH.STA.MMRT,37.0
+Sri Lanka,LKA,2003,maternal_mortality,SH.STA.MMRT,35.0
+Sri Lanka,LKA,2002,maternal_mortality,SH.STA.MMRT,36.0
+Sri Lanka,LKA,2001,maternal_mortality,SH.STA.MMRT,37.0
+Sri Lanka,LKA,2000,maternal_mortality,SH.STA.MMRT,39.0
+Nepal,NPL,2023,maternal_mortality,SH.STA.MMRT,142.0
+Nepal,NPL,2022,maternal_mortality,SH.STA.MMRT,139.0
+Nepal,NPL,2021,maternal_mortality,SH.STA.MMRT,173.0
+Nepal,NPL,2020,maternal_mortality,SH.STA.MMRT,153.0
+Nepal,NPL,2019,maternal_mortality,SH.STA.MMRT,170.0
+Nepal,NPL,2018,maternal_mortality,SH.STA.MMRT,183.0
+Nepal,NPL,2017,maternal_mortality,SH.STA.MMRT,197.0
+Nepal,NPL,2016,maternal_mortality,SH.STA.MMRT,214.0
+Nepal,NPL,2015,maternal_mortality,SH.STA.MMRT,236.0
+Nepal,NPL,2014,maternal_mortality,SH.STA.MMRT,245.0
+Nepal,NPL,2013,maternal_mortality,SH.STA.MMRT,258.0
+Nepal,NPL,2012,maternal_mortality,SH.STA.MMRT,272.0
+Nepal,NPL,2011,maternal_mortality,SH.STA.MMRT,286.0
+Nepal,NPL,2010,maternal_mortality,SH.STA.MMRT,297.0
+Nepal,NPL,2009,maternal_mortality,SH.STA.MMRT,299.0
+Nepal,NPL,2008,maternal_mortality,SH.STA.MMRT,302.0
+Nepal,NPL,2007,maternal_mortality,SH.STA.MMRT,309.0
+Nepal,NPL,2006,maternal_mortality,SH.STA.MMRT,318.0
+Nepal,NPL,2005,maternal_mortality,SH.STA.MMRT,344.0
+Nepal,NPL,2004,maternal_mortality,SH.STA.MMRT,364.0
+Nepal,NPL,2003,maternal_mortality,SH.STA.MMRT,387.0
+Nepal,NPL,2002,maternal_mortality,SH.STA.MMRT,414.0
+Nepal,NPL,2001,maternal_mortality,SH.STA.MMRT,443.0
+Nepal,NPL,2000,maternal_mortality,SH.STA.MMRT,480.0
+Pakistan,PAK,2023,maternal_mortality,SH.STA.MMRT,155.0
+Pakistan,PAK,2022,maternal_mortality,SH.STA.MMRT,160.0
+Pakistan,PAK,2021,maternal_mortality,SH.STA.MMRT,193.0
+Pakistan,PAK,2020,maternal_mortality,SH.STA.MMRT,178.0
+Pakistan,PAK,2019,maternal_mortality,SH.STA.MMRT,173.0
+Pakistan,PAK,2018,maternal_mortality,SH.STA.MMRT,178.0
+Pakistan,PAK,2017,maternal_mortality,SH.STA.MMRT,184.0
+Pakistan,PAK,2016,maternal_mortality,SH.STA.MMRT,193.0
+Pakistan,PAK,2015,maternal_mortality,SH.STA.MMRT,202.0
+Pakistan,PAK,2014,maternal_mortality,SH.STA.MMRT,211.0
+Pakistan,PAK,2013,maternal_mortality,SH.STA.MMRT,220.0
+Pakistan,PAK,2012,maternal_mortality,SH.STA.MMRT,227.0
+Pakistan,PAK,2011,maternal_mortality,SH.STA.MMRT,234.0
+Pakistan,PAK,2010,maternal_mortality,SH.STA.MMRT,240.0
+Pakistan,PAK,2009,maternal_mortality,SH.STA.MMRT,246.0
+Pakistan,PAK,2008,maternal_mortality,SH.STA.MMRT,254.0
+Pakistan,PAK,2007,maternal_mortality,SH.STA.MMRT,265.0
+Pakistan,PAK,2006,maternal_mortality,SH.STA.MMRT,284.0
+Pakistan,PAK,2005,maternal_mortality,SH.STA.MMRT,316.0
+Pakistan,PAK,2004,maternal_mortality,SH.STA.MMRT,333.0
+Pakistan,PAK,2003,maternal_mortality,SH.STA.MMRT,358.0
+Pakistan,PAK,2002,maternal_mortality,SH.STA.MMRT,380.0
+Pakistan,PAK,2001,maternal_mortality,SH.STA.MMRT,400.0
+Pakistan,PAK,2000,maternal_mortality,SH.STA.MMRT,419.0
+Bangladesh,BGD,2023,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.17014575
+Bangladesh,BGD,2022,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.21544909
+Bangladesh,BGD,2021,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.26678729
+Bangladesh,BGD,2020,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.18254924
+Bangladesh,BGD,2019,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.12712646
+Bangladesh,BGD,2018,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.31622243
+Bangladesh,BGD,2017,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.36720181
+Bangladesh,BGD,2016,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.38938212
+Bangladesh,BGD,2015,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.27217698
+Bangladesh,BGD,2014,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.27915168
+Bangladesh,BGD,2013,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.29574466
+Bangladesh,BGD,2012,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.3537879
+Bangladesh,BGD,2011,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.36418128
+Bangladesh,BGD,2010,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.28807664
+Bangladesh,BGD,2009,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.18321705
+Bangladesh,BGD,2008,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.11878848
+Bangladesh,BGD,2007,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.17268491
+Bangladesh,BGD,2006,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.10646582
+Bangladesh,BGD,2005,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.05873919
+Bangladesh,BGD,2004,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,1.99854314
+Bangladesh,BGD,2003,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,1.96152198
+Bangladesh,BGD,2002,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,1.93417108
+Bangladesh,BGD,2001,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,1.77201855
+Bangladesh,BGD,2000,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,1.80504513
+India,IND,2023,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.33944035
+India,IND,2022,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.39623499
+India,IND,2021,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.34680939
+India,IND,2020,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.34146094
+India,IND,2019,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.95299792
+India,IND,2018,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.8584938
+India,IND,2017,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.93597651
+India,IND,2016,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.50430417
+India,IND,2015,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.59565973
+India,IND,2014,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.61956549
+India,IND,2013,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.74944186
+India,IND,2012,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.32935286
+India,IND,2011,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.24634218
+India,IND,2010,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.33625913
+India,IND,2009,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.54637694
+India,IND,2008,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.58856082
+India,IND,2007,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.58103991
+India,IND,2006,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.66901541
+India,IND,2005,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.85508275
+India,IND,2004,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.02679491
+India,IND,2003,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.07877731
+India,IND,2002,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.31453371
+India,IND,2001,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.33754253
+India,IND,2000,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.10568476
+Sri Lanka,LKA,2023,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.68313766
+Sri Lanka,LKA,2022,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.98300457
+Sri Lanka,LKA,2021,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.19427729
+Sri Lanka,LKA,2020,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.27431631
+Sri Lanka,LKA,2019,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.70119572
+Sri Lanka,LKA,2018,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.6418879
+Sri Lanka,LKA,2017,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.33093429
+Sri Lanka,LKA,2016,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.61788416
+Sri Lanka,LKA,2015,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.6826396
+Sri Lanka,LKA,2014,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.46786141
+Sri Lanka,LKA,2013,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.69365358
+Sri Lanka,LKA,2012,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.30659294
+Sri Lanka,LKA,2011,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.5819521
+Sri Lanka,LKA,2010,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.7414515
+Sri Lanka,LKA,2009,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.05676842
+Sri Lanka,LKA,2008,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.85482955
+Sri Lanka,LKA,2007,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.82258177
+Sri Lanka,LKA,2006,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.85019565
+Sri Lanka,LKA,2005,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.87908745
+Sri Lanka,LKA,2004,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.03912592
+Sri Lanka,LKA,2003,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.64646697
+Sri Lanka,LKA,2002,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.03715754
+Sri Lanka,LKA,2001,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.05662823
+Sri Lanka,LKA,2000,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.10818672
+Nepal,NPL,2023,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,6.15843678
+Nepal,NPL,2022,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,6.52950287
+Nepal,NPL,2021,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.53498316
+Nepal,NPL,2020,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.2080965
+Nepal,NPL,2019,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.44524717
+Nepal,NPL,2018,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.52845383
+Nepal,NPL,2017,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.72174025
+Nepal,NPL,2016,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.42378998
+Nepal,NPL,2015,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.46615553
+Nepal,NPL,2014,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,5.07549381
+Nepal,NPL,2013,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.63012981
+Nepal,NPL,2012,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.49078751
+Nepal,NPL,2011,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.45220184
+Nepal,NPL,2010,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.36131525
+Nepal,NPL,2009,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.90179515
+Nepal,NPL,2008,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.81756353
+Nepal,NPL,2007,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.67297482
+Nepal,NPL,2006,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.54402447
+Nepal,NPL,2005,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.95095325
+Nepal,NPL,2004,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,4.04629898
+Nepal,NPL,2003,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.8560729
+Nepal,NPL,2002,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.93863344
+Nepal,NPL,2001,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.81229901
+Nepal,NPL,2000,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,3.13292074
+Pakistan,PAK,2023,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.51988316
+Pakistan,PAK,2022,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.90354776
+Pakistan,PAK,2021,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.99015832
+Pakistan,PAK,2020,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.95273018
+Pakistan,PAK,2019,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.84736943
+Pakistan,PAK,2018,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.82844949
+Pakistan,PAK,2017,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.7863009
+Pakistan,PAK,2016,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.57026362
+Pakistan,PAK,2015,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.49493265
+Pakistan,PAK,2014,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.48899078
+Pakistan,PAK,2013,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.4164784
+Pakistan,PAK,2012,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.22185278
+Pakistan,PAK,2011,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.23121333
+Pakistan,PAK,2010,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.42967653
+Pakistan,PAK,2009,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.49995875
+Pakistan,PAK,2008,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.56806731
+Pakistan,PAK,2007,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.62370729
+Pakistan,PAK,2006,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.73132491
+Pakistan,PAK,2005,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.37323904
+Pakistan,PAK,2004,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.03666282
+Pakistan,PAK,2003,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.10399199
+Pakistan,PAK,2002,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.42219901
+Pakistan,PAK,2001,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.33959723
+Pakistan,PAK,2000,health_exp_pct_gdp,SH.XPD.CHEX.GD.ZS,2.48079324
+Bangladesh,BGD,2023,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,53.46432495
+Bangladesh,BGD,2022,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,56.62142181
+Bangladesh,BGD,2021,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,56.09640121
+Bangladesh,BGD,2020,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,49.0274353
+Bangladesh,BGD,2019,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,45.07677078
+Bangladesh,BGD,2018,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,44.78892899
+Bangladesh,BGD,2017,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,42.17510986
+Bangladesh,BGD,2016,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,39.30647659
+Bangladesh,BGD,2015,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,33.20998764
+Bangladesh,BGD,2014,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,29.91152382
+Bangladesh,BGD,2013,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,26.96918297
+Bangladesh,BGD,2012,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,23.43771553
+Bangladesh,BGD,2011,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,22.77348328
+Bangladesh,BGD,2010,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,20.62105751
+Bangladesh,BGD,2009,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,17.7030201
+Bangladesh,BGD,2008,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,15.5619669
+Bangladesh,BGD,2007,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,14.03898716
+Bangladesh,BGD,2006,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,12.05988026
+Bangladesh,BGD,2005,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,11.31403732
+Bangladesh,BGD,2004,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,10.78997898
+Bangladesh,BGD,2003,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,9.98434258
+Bangladesh,BGD,2002,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,9.05402279
+Bangladesh,BGD,2001,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,8.10025787
+Bangladesh,BGD,2000,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,8.27585602
+India,IND,2023,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,84.68669891
+India,IND,2022,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,81.50888824
+India,IND,2021,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,75.54971313
+India,IND,2020,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,63.83099747
+India,IND,2019,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,60.6913681
+India,IND,2018,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,57.46551132
+India,IND,2017,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,56.66844559
+India,IND,2016,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,59.72652817
+India,IND,2015,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,58.12401581
+India,IND,2014,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,56.3490181
+India,IND,2013,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,55.46933746
+India,IND,2012,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,48.45263672
+India,IND,2011,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,48.18242264
+India,IND,2010,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,44.79586029
+India,IND,2009,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,38.05965042
+India,IND,2008,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,37.65440369
+India,IND,2007,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,35.63138962
+India,IND,2006,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,29.37600899
+India,IND,2005,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,27.49770737
+India,IND,2004,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,24.9240799
+India,IND,2003,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,21.89380074
+India,IND,2002,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,20.15651703
+India,IND,2001,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,19.74444199
+India,IND,2000,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,18.47883415
+Sri Lanka,LKA,2023,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,134.23654175
+Sri Lanka,LKA,2022,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,130.09327698
+Sri Lanka,LKA,2021,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,202.75497437
+Sri Lanka,LKA,2020,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,159.71383667
+Sri Lanka,LKA,2019,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,147.01193237
+Sri Lanka,LKA,2018,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,154.64622498
+Sri Lanka,LKA,2017,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,142.32518005
+Sri Lanka,LKA,2016,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,145.32496643
+Sri Lanka,LKA,2015,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,144.29077148
+Sri Lanka,LKA,2014,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,132.82194519
+Sri Lanka,LKA,2013,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,133.15968323
+Sri Lanka,LKA,2012,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,110.03600311
+Sri Lanka,LKA,2011,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,115.51642609
+Sri Lanka,LKA,2010,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,105.07371521
+Sri Lanka,LKA,2009,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,97.26274872
+Sri Lanka,LKA,2008,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,90.00082397
+Sri Lanka,LKA,2007,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,71.38779449
+Sri Lanka,LKA,2006,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,63.2890892
+Sri Lanka,LKA,2005,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,55.40001297
+Sri Lanka,LKA,2004,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,49.14835358
+Sri Lanka,LKA,2003,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,40.82443619
+Sri Lanka,LKA,2002,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,41.24043274
+Sri Lanka,LKA,2001,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,39.87185287
+Sri Lanka,LKA,2000,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,42.54893112
+Nepal,NPL,2023,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,83.96018982
+Nepal,NPL,2022,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,87.34230042
+Nepal,NPL,2021,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,69.1880188
+Nepal,NPL,2020,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,59.07941437
+Nepal,NPL,2019,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,53.61107254
+Nepal,NPL,2018,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,51.16546249
+Nepal,NPL,2017,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,49.63085556
+Nepal,NPL,2016,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,47.1232872
+Nepal,NPL,2015,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,46.49585342
+Nepal,NPL,2014,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,41.9739151
+Nepal,NPL,2013,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,35.14327621
+Nepal,NPL,2012,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,33.64963913
+Nepal,NPL,2011,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,34.14775085
+Nepal,NPL,2010,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,29.62231827
+Nepal,NPL,2009,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,20.86620903
+Nepal,NPL,2008,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,18.86374855
+Nepal,NPL,2007,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,17.13900185
+Nepal,NPL,2006,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,13.68047714
+Nepal,NPL,2005,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,14.14693356
+Nepal,NPL,2004,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,12.92468262
+Nepal,NPL,2003,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,11.06888008
+Nepal,NPL,2002,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,10.46419716
+Nepal,NPL,2001,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,10.26854038
+Nepal,NPL,2000,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,8.34249592
+Pakistan,PAK,2023,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,30.48608398
+Pakistan,PAK,2022,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,38.76602173
+Pakistan,PAK,2021,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,42.79639816
+Pakistan,PAK,2020,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,36.9091301
+Pakistan,PAK,2019,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,36.01374817
+Pakistan,PAK,2018,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,40.09578323
+Pakistan,PAK,2017,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,42.07228851
+Pakistan,PAK,2016,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,36.46934128
+Pakistan,PAK,2015,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,33.99359894
+Pakistan,PAK,2014,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,32.11787415
+Pakistan,PAK,2013,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,28.20998955
+Pakistan,PAK,2012,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,25.59742928
+Pakistan,PAK,2011,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,25.02491379
+Pakistan,PAK,2010,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,23.62846184
+Pakistan,PAK,2009,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,23.14643288
+Pakistan,PAK,2008,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,24.34272766
+Pakistan,PAK,2007,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,26.14198685
+Pakistan,PAK,2006,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,24.43647003
+Pakistan,PAK,2005,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,19.58962631
+Pakistan,PAK,2004,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,15.53542328
+Pakistan,PAK,2003,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,14.34851551
+Pakistan,PAK,2002,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,14.98332214
+Pakistan,PAK,2001,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,13.41587162
+Pakistan,PAK,2000,health_exp_per_capita_usd,SH.XPD.CHEX.PC.CD,15.36755657
+Bangladesh,BGD,2023,gdp_per_capita_usd,NY.GDP.PCAP.CD,2551.01773827307
+Bangladesh,BGD,2022,gdp_per_capita_usd,NY.GDP.PCAP.CD,2716.48592780431
+Bangladesh,BGD,2021,gdp_per_capita_usd,NY.GDP.PCAP.CD,2482.84917843357
+Bangladesh,BGD,2020,gdp_per_capita_usd,NY.GDP.PCAP.CD,2248.85078828233
+Bangladesh,BGD,2019,gdp_per_capita_usd,NY.GDP.PCAP.CD,2129.79896954606
+Bangladesh,BGD,2018,gdp_per_capita_usd,NY.GDP.PCAP.CD,1965.24372731467
+Bangladesh,BGD,2017,gdp_per_capita_usd,NY.GDP.PCAP.CD,1811.08221668646
+Bangladesh,BGD,2016,gdp_per_capita_usd,NY.GDP.PCAP.CD,1649.28380858601
+Bangladesh,BGD,2015,gdp_per_capita_usd,NY.GDP.PCAP.CD,1224.38647668165
+Bangladesh,BGD,2014,gdp_per_capita_usd,NY.GDP.PCAP.CD,1094.46199702838
+Bangladesh,BGD,2013,gdp_per_capita_usd,NY.GDP.PCAP.CD,958.262989798283
+Bangladesh,BGD,2012,gdp_per_capita_usd,NY.GDP.PCAP.CD,859.680536375497
+Bangladesh,BGD,2011,gdp_per_capita_usd,NY.GDP.PCAP.CD,837.336944695647
+Bangladesh,BGD,2010,gdp_per_capita_usd,NY.GDP.PCAP.CD,757.385280361508
+Bangladesh,BGD,2009,gdp_per_capita_usd,NY.GDP.PCAP.CD,679.211477428056
+Bangladesh,BGD,2008,gdp_per_capita_usd,NY.GDP.PCAP.CD,613.06204104124
+Bangladesh,BGD,2007,gdp_per_capita_usd,NY.GDP.PCAP.CD,537.955492792911
+Bangladesh,BGD,2006,gdp_per_capita_usd,NY.GDP.PCAP.CD,490.388026533289
+Bangladesh,BGD,2005,gdp_per_capita_usd,NY.GDP.PCAP.CD,480.08585075452
+Bangladesh,BGD,2004,gdp_per_capita_usd,NY.GDP.PCAP.CD,455.614016909798
+Bangladesh,BGD,2003,gdp_per_capita_usd,NY.GDP.PCAP.CD,426.74880754362
+Bangladesh,BGD,2002,gdp_per_capita_usd,NY.GDP.PCAP.CD,393.886422327628
+Bangladesh,BGD,2001,gdp_per_capita_usd,NY.GDP.PCAP.CD,394.65641001891
+Bangladesh,BGD,2000,gdp_per_capita_usd,NY.GDP.PCAP.CD,396.670730249751
+India,IND,2023,gdp_per_capita_usd,NY.GDP.PCAP.CD,2441.95535031146
+India,IND,2022,gdp_per_capita_usd,NY.GDP.PCAP.CD,2285.16465192042
+India,IND,2021,gdp_per_capita_usd,NY.GDP.PCAP.CD,2239.61384367482
+India,IND,2020,gdp_per_capita_usd,NY.GDP.PCAP.CD,1907.04251637669
+India,IND,2019,gdp_per_capita_usd,NY.GDP.PCAP.CD,2041.42863698585
+India,IND,2018,gdp_per_capita_usd,NY.GDP.PCAP.CD,1966.25455171679
+India,IND,2017,gdp_per_capita_usd,NY.GDP.PCAP.CD,1950.10468280866
+India,IND,2016,gdp_per_capita_usd,NY.GDP.PCAP.CD,1707.50892912243
+India,IND,2015,gdp_per_capita_usd,NY.GDP.PCAP.CD,1583.99815907985
+India,IND,2014,gdp_per_capita_usd,NY.GDP.PCAP.CD,1553.88396075118
+India,IND,2013,gdp_per_capita_usd,NY.GDP.PCAP.CD,1432.84397512195
+India,IND,2012,gdp_per_capita_usd,NY.GDP.PCAP.CD,1429.32199520032
+India,IND,2011,gdp_per_capita_usd,NY.GDP.PCAP.CD,1445.46127486037
+India,IND,2010,gdp_per_capita_usd,NY.GDP.PCAP.CD,1347.51939071367
+India,IND,2009,gdp_per_capita_usd,NY.GDP.PCAP.CD,1094.94974598436
+India,IND,2008,gdp_per_capita_usd,NY.GDP.PCAP.CD,992.519584923828
+India,IND,2007,gdp_per_capita_usd,NY.GDP.PCAP.CD,1021.88707706826
+India,IND,2006,gdp_per_capita_usd,NY.GDP.PCAP.CD,801.668353659022
+India,IND,2005,gdp_per_capita_usd,NY.GDP.PCAP.CD,710.488080408949
+India,IND,2004,gdp_per_capita_usd,NY.GDP.PCAP.CD,624.258826510066
+India,IND,2003,gdp_per_capita_usd,NY.GDP.PCAP.CD,544.143133545002
+India,IND,2002,gdp_per_capita_usd,NY.GDP.PCAP.CD,469.149928973927
+India,IND,2001,gdp_per_capita_usd,NY.GDP.PCAP.CD,450.357900514128
+India,IND,2000,gdp_per_capita_usd,NY.GDP.PCAP.CD,442.750218937263
+Sri Lanka,LKA,2023,gdp_per_capita_usd,NY.GDP.PCAP.CD,3815.41531767769
+Sri Lanka,LKA,2022,gdp_per_capita_usd,NY.GDP.PCAP.CD,3342.63650437727
+Sri Lanka,LKA,2021,gdp_per_capita_usd,NY.GDP.PCAP.CD,3996.96240531688
+Sri Lanka,LKA,2020,gdp_per_capita_usd,NY.GDP.PCAP.CD,3847.60136741182
+Sri Lanka,LKA,2019,gdp_per_capita_usd,NY.GDP.PCAP.CD,4081.94772178134
+Sri Lanka,LKA,2018,gdp_per_capita_usd,NY.GDP.PCAP.CD,4358.56095905888
+Sri Lanka,LKA,2017,gdp_per_capita_usd,NY.GDP.PCAP.CD,4398.88828786059
+Sri Lanka,LKA,2016,gdp_per_capita_usd,NY.GDP.PCAP.CD,4149.19189391879
+Sri Lanka,LKA,2015,gdp_per_capita_usd,NY.GDP.PCAP.CD,4057.71582716521
+Sri Lanka,LKA,2014,gdp_per_capita_usd,NY.GDP.PCAP.CD,3972.04377042271
+Sri Lanka,LKA,2013,gdp_per_capita_usd,NY.GDP.PCAP.CD,3739.43182292825
+Sri Lanka,LKA,2012,gdp_per_capita_usd,NY.GDP.PCAP.CD,3327.77612404326
+Sri Lanka,LKA,2011,gdp_per_capita_usd,NY.GDP.PCAP.CD,3224.95745082305
+Sri Lanka,LKA,2010,gdp_per_capita_usd,NY.GDP.PCAP.CD,2808.36245207687
+Sri Lanka,LKA,2009,gdp_per_capita_usd,NY.GDP.PCAP.CD,2026.65939950702
+Sri Lanka,LKA,2008,gdp_per_capita_usd,NY.GDP.PCAP.CD,1973.58476901287
+Sri Lanka,LKA,2007,gdp_per_capita_usd,NY.GDP.PCAP.CD,1578.63451125392
+Sri Lanka,LKA,2006,gdp_per_capita_usd,NY.GDP.PCAP.CD,1388.89739119932
+Sri Lanka,LKA,2005,gdp_per_capita_usd,NY.GDP.PCAP.CD,1207.21994764165
+Sri Lanka,LKA,2004,gdp_per_capita_usd,NY.GDP.PCAP.CD,1028.62068132555
+Sri Lanka,LKA,2003,gdp_per_capita_usd,NY.GDP.PCAP.CD,946.382255128072
+Sri Lanka,LKA,2002,gdp_per_capita_usd,NY.GDP.PCAP.CD,834.936014905338
+Sri Lanka,LKA,2001,gdp_per_capita_usd,NY.GDP.PCAP.CD,803.544026627385
+Sri Lanka,LKA,2000,gdp_per_capita_usd,NY.GDP.PCAP.CD,860.199884304769
+Nepal,NPL,2023,gdp_per_capita_usd,NY.GDP.PCAP.CD,1382.38300895424
+Nepal,NPL,2022,gdp_per_capita_usd,NY.GDP.PCAP.CD,1385.91066002922
+Nepal,NPL,2021,gdp_per_capita_usd,NY.GDP.PCAP.CD,1252.75076731986
+Nepal,NPL,2020,gdp_per_capita_usd,NY.GDP.PCAP.CD,1154.21517578318
+Nepal,NPL,2019,gdp_per_capita_usd,NY.GDP.PCAP.CD,1203.14294706401
+Nepal,NPL,2018,gdp_per_capita_usd,NY.GDP.PCAP.CD,1179.19843190389
+Nepal,NPL,2017,gdp_per_capita_usd,NY.GDP.PCAP.CD,1034.28374906846
+Nepal,NPL,2016,gdp_per_capita_usd,NY.GDP.PCAP.CD,877.256454696737
+Nepal,NPL,2015,gdp_per_capita_usd,NY.GDP.PCAP.CD,875.543635474862
+Nepal,NPL,2014,gdp_per_capita_usd,NY.GDP.PCAP.CD,821.455224911731
+Nepal,NPL,2013,gdp_per_capita_usd,NY.GDP.PCAP.CD,803.269595420477
+Nepal,NPL,2012,gdp_per_capita_usd,NY.GDP.PCAP.CD,788.202937148377
+Nepal,NPL,2011,gdp_per_capita_usd,NY.GDP.PCAP.CD,785.518656222132
+Nepal,NPL,2010,gdp_per_capita_usd,NY.GDP.PCAP.CD,585.278491984574
+Nepal,NPL,2009,gdp_per_capita_usd,NY.GDP.PCAP.CD,473.078751198621
+Nepal,NPL,2008,gdp_per_capita_usd,NY.GDP.PCAP.CD,464.817391891529
+Nepal,NPL,2007,gdp_per_capita_usd,NY.GDP.PCAP.CD,385.449767660642
+Nepal,NPL,2006,gdp_per_capita_usd,NY.GDP.PCAP.CD,340.431796437968
+Nepal,NPL,2005,gdp_per_capita_usd,NY.GDP.PCAP.CD,309.024168339372
+Nepal,NPL,2004,gdp_per_capita_usd,NY.GDP.PCAP.CD,279.587750044428
+Nepal,NPL,2003,gdp_per_capita_usd,NY.GDP.PCAP.CD,246.429706587633
+Nepal,NPL,2002,gdp_per_capita_usd,NY.GDP.PCAP.CD,238.89140296106
+Nepal,NPL,2001,gdp_per_capita_usd,NY.GDP.PCAP.CD,240.795114544664
+Nepal,NPL,2000,gdp_per_capita_usd,NY.GDP.PCAP.CD,223.830289183078
+Pakistan,PAK,2023,gdp_per_capita_usd,NY.GDP.PCAP.CD,1361.53533381657
+Pakistan,PAK,2022,gdp_per_capita_usd,NY.GDP.PCAP.CD,1540.89066683913
+Pakistan,PAK,2021,gdp_per_capita_usd,NY.GDP.PCAP.CD,1456.7316356035
+Pakistan,PAK,2020,gdp_per_capita_usd,NY.GDP.PCAP.CD,1278.39735206896
+Pakistan,PAK,2019,gdp_per_capita_usd,NY.GDP.PCAP.CD,1390.41690981745
+Pakistan,PAK,2018,gdp_per_capita_usd,NY.GDP.PCAP.CD,1569.33814626355
+Pakistan,PAK,2017,gdp_per_capita_usd,NY.GDP.PCAP.CD,1519.23459514248
+Pakistan,PAK,2016,gdp_per_capita_usd,NY.GDP.PCAP.CD,1424.69161195897
+Pakistan,PAK,2015,gdp_per_capita_usd,NY.GDP.PCAP.CD,1380.47020838317
+Pakistan,PAK,2014,gdp_per_capita_usd,NY.GDP.PCAP.CD,1266.61340849959
+Pakistan,PAK,2013,gdp_per_capita_usd,NY.GDP.PCAP.CD,1225.4340119198
+Pakistan,PAK,2012,gdp_per_capita_usd,NY.GDP.PCAP.CD,1204.36475491585
+Pakistan,PAK,2011,gdp_per_capita_usd,NY.GDP.PCAP.CD,1131.73513834324
+Pakistan,PAK,2010,gdp_per_capita_usd,NY.GDP.PCAP.CD,987.304571124485
+Pakistan,PAK,2009,gdp_per_capita_usd,NY.GDP.PCAP.CD,963.788066395225
+Pakistan,PAK,2008,gdp_per_capita_usd,NY.GDP.PCAP.CD,1067.04324565284
+Pakistan,PAK,2007,gdp_per_capita_usd,NY.GDP.PCAP.CD,998.090114197524
+Pakistan,PAK,2006,gdp_per_capita_usd,NY.GDP.PCAP.CD,900.873564984808
+Pakistan,PAK,2005,gdp_per_capita_usd,NY.GDP.PCAP.CD,827.619861189926
+Pakistan,PAK,2004,gdp_per_capita_usd,NY.GDP.PCAP.CD,771.902247348954
+Pakistan,PAK,2003,gdp_per_capita_usd,NY.GDP.PCAP.CD,672.44178669894
+Pakistan,PAK,2002,gdp_per_capita_usd,NY.GDP.PCAP.CD,599.937345723927
+Pakistan,PAK,2001,gdp_per_capita_usd,NY.GDP.PCAP.CD,609.939506905073
+Pakistan,PAK,2000,gdp_per_capita_usd,NY.GDP.PCAP.CD,642.338346499898
