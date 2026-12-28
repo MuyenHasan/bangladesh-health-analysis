@@ -68,7 +68,7 @@ outputs/                    summary table, dashboard (HTML and image)
 
 ## How to run
 
-Open `01_data_preparation.ipynb` in Google Colab and choose **Runtime → Run all**. To use the interactive dashboard, download `outputs/dashboard.html` and open it in a browser.
+Open `01_data_preparation.ipynb` in Google Colab and choose **Runtime → Run all**. To use the interactive dashboard, download `outputs/dashboard.html` and open it in a browser. To run it on your own computer, install the packages with pip install -r requirements.txt.
 
 ## Author
 
