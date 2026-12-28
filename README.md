@@ -20,3 +20,19 @@ Changes compare 2000 with 2023. US$ values are current prices, not adjusted for 
 - Its maternal mortality fell from 523 to 115 per 100,000 live births, a percentage fall almost equal to India's.
 - Its under-5 mortality fell from 85.5 to 30.6 per 1,000 live births, but in 2023 it was still higher than in Sri Lanka, Nepal and India.
 - It had the lowest health spending as a share of GDP of the five countries in 2023.
+
+## Data
+
+Source: World Bank Open Data API, downloaded in December 2026.
+
+| Indicator | Code |
+|---|---|
+| Life expectancy at birth | `SP.DYN.LE00.IN` |
+| Under-5 mortality rate | `SH.DYN.MORT` |
+| Maternal mortality ratio | `SH.STA.MMRT` |
+| Health expenditure (% of GDP) | `SH.XPD.CHEX.GD.ZS` |
+| Health expenditure per capita | `SH.XPD.CHEX.PC.CD` |
+| GDP per capita | `NY.GDP.PCAP.CD` |
+
+The dataset has 720 values (5 countries × 6 indicators × 24 years), with no missing values or duplicates.
+
