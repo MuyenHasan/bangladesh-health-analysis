@@ -36,7 +36,6 @@ Source: World Bank Open Data API, downloaded in December 2026.
 
 The dataset has 720 values (5 countries × 6 indicators × 24 years), with no missing values or duplicates.
 
-
 ## Method
 
 1. **Download** the data with Python (`requests`).
