@@ -40,7 +40,7 @@ The dataset has 720 values (5 countries × 6 indicators × 24 years), with no mi
 
 1. **Download** the data with Python (`requests`).
 2. **Check and clean** it with pandas: types, missing values, duplicates, value ranges and large yearly changes.
-3. **Query** it with SQL (SQLite) to compare 2000 with 2023.
+3. **Query** it with SQL (SQLite) to compare 2000 with 2023 (see queries.sql).
 4. **Visualise** it in an interactive Plotly dashboard.
 
 ## Unusual values
