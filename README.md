@@ -43,3 +43,32 @@ The dataset has 720 values (5 countries × 6 indicators × 24 years), with no mi
 2. **Check and clean** it with pandas: types, missing values, duplicates, value ranges and large yearly changes.
 3. **Query** it with SQL (SQLite) to compare 2000 with 2023.
 4. **Visualise** it in an interactive Plotly dashboard.
+
+## Unusual values
+
+22 year-on-year changes above 25% were flagged and kept in the data.
+
+- Sri Lanka's under-5 mortality spikes in 2004 and 2009. UN estimates [add crisis deaths to the affected year](https://ourworldindata.org/grapher/global-health), and these years coincide with the tsunami and the end of the civil war.
+- Maternal mortality rose in 2021 in several countries. WHO notes that [COVID-19 may have contributed](https://www.who.int/news-room/fact-sheets/detail/maternal-mortality) to the global rise that year.
+
+## Limitations
+
+- This is a descriptive comparison. It does not show what caused any change.
+- Comparing two years hides what happened in between.
+- The World Bank figures include modelled estimates and may be revised.
+
+## Files
+
+```
+01_data_preparation.ipynb   full analysis
+data/                       raw and cleaned CSV files
+outputs/                    summary table, dashboard (HTML and image)
+```
+
+## How to run
+
+Open `01_data_preparation.ipynb` in Google Colab and choose **Runtime → Run all**. To use the interactive dashboard, download `outputs/dashboard.html` and open it in a browser.
+
+## Author
+
+Md Muyen Hasan Parvez, [github.com/MuyenHasan](https://github.com/MuyenHasan)
